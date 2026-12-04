@@ -22,7 +22,8 @@ export const site = {
   phoneVerified: true,
   email: 'info@prescotteliteepoxyflooring.com',
 
-  map: { query: "730 6th St #455, Prescott, AZ 86301", lat: 34.541, lng: -112.469, zoom: 13 },
+  map: { query: "730 6th St #455, Prescott, AZ 86301", lat: 34.541, lng: -112.469, zoom: 13,
+    embed: "https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d113577.44116363749!2d-112.45355449999998!3d34.599939049999996!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4d8ec383e92b7fb%3A0x5216b85708d36472!2sPrescott%20Elite%20Epoxy%20Flooring!5e1!3m2!1sen!2sus!4v1796357482510!5m2!1sen!2sus" },
 
   serviceAreas: [
     { name: 'Prescott', note: 'From the historic downtown and Mt. Vernon Street to Prescott Lakes and the Ranch.' },

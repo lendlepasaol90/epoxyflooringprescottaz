@@ -69,7 +69,7 @@ export function header(current = '') {
 
 export function footer() {
   const m = site.map;
-  const src = `https://maps.google.com/maps?q=${encodeURIComponent(`${site.name}, ${m.query}`)}&z=${m.zoom}&output=embed`;
+  const src = m.embed;
   return `<footer class="foot">
   <div class="wrap foot__grid">
     <div class="foot__brand">
@@ -80,7 +80,7 @@ export function footer() {
     </div>
     <nav aria-label="Footer services"><p class="foot__h">Services</p><ul>${services.map((s) => `<li><a href="/${s.slug}/">${esc(s.name)}</a></li>`).join('')}</ul></nav>
     <nav aria-label="Footer pages"><p class="foot__h">Company</p><ul><li><a href="/about-us/">About us</a></li><li><a href="/service-areas/">Service areas</a></li><li><a href="/contact-us/">Contact</a></li><li><a href="/privacy-policy/">Privacy policy</a></li><li><a href="/sitemap.xml">Sitemap</a></li></ul></nav>
-    <div class="foot__map"><p class="foot__h">Prescott, Arizona</p><div class="frame frame--dark"><iframe title="Map of Prescott, Arizona" src="${src}" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></div>
+    <div class="foot__map"><p class="foot__h">Prescott, Arizona</p><div class="frame frame--dark"><iframe title="Map of Prescott, Arizona" src="${src}" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe></div></div>
   </div>
   <div class="wrap foot__base"><p>© <span data-year>2026</span> ${esc(site.name)}</p><p>Serving Prescott and central Yavapai County</p></div>
 </footer>
